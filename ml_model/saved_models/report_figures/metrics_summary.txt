@@ -1,0 +1,7 @@
+MobileNetV2 Model Performance
+=============================
+
+Accuracy  : 97.02%
+Precision : 97.19%
+Recall    : 97.02%
+F1-Score  : 97.00%

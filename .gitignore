@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+.venv/
+*.sqlite3
+.env
+.env.*
+
+# ML artifacts
+ml_model/saved_models/*.keras
+ml_model/dataset/
+ml_model/saved_models/*.h5
+
+# Backend
+backend/media/*
+!backend/media/.gitkeep
+
+# Node / React
+node_modules/
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
